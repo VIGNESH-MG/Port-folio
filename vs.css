@@ -1,0 +1,208 @@
+/* Base styles remain same */
+@font-face {
+    font-family: "Gulams";
+    src: url("GulamsCondensedDemoExtrabold-8OBrD.otf");
+}
+* {
+    margin: 0;
+    padding: 0;
+    color: white;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+::selection {
+  color: white;
+  background: blue;
+}
+
+section {
+    width: 100%;
+    background-color: rgb(1, 24, 39);
+}
+
+/* Header */
+header {
+    height: 70px;
+    width: 100%;
+    background-color: rgb(1, 24, 39);
+    position: fixed;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 5%;
+    box-shadow: 0px 5px 15px black;
+    z-index: 999;
+}
+header .left h1 {
+    font-size: 1.5rem;
+}
+header .right {
+    display: flex;
+    gap: 20px;
+}
+header .right a {
+    text-decoration: none;
+    color: rgb(189, 187, 187);
+    font-size: 1rem;
+}
+header .right a:hover {
+    color: white;
+    text-decoration: underline;
+    text-underline-offset: 8px;
+    text-decoration-color: rgb(67, 174, 255);
+}
+
+/* Home Section */
+.home {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+    padding: 120px 5% 50px;
+}
+.home .left, .home .right {
+    flex: 1 1 45%;
+    min-width: 300px;
+}
+.home .left h1 {
+    font-size: 3rem;
+}
+.home .left h2, .home .left h3 {
+    font-size: 1.5rem;
+}
+.home .left .inner {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+.home .left .inner .img1 img {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+}
+.home .left a div {
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: white;
+    border-radius: 5px;
+}
+.home .left a h4 {
+    color: black;
+}
+
+/* About Section */
+.about {
+    padding: 70px 5% 100px;
+    background-color: rgb(5, 34, 53);
+}
+.about .main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.about .left, .about .right {
+    flex: 1 1 45%;
+    min-width: 300px;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.skills-container .skill {
+    border: 1px solid rgb(168, 167, 167);
+    color: rgb(168, 167, 167);
+    border-radius: 20px;
+    padding: 8px 15px;
+    font-size: 0.9rem;
+}
+.skills-container .skill:hover {
+    border-color: white;
+    color: white;
+}
+
+/* Projects */
+.project {
+    padding: 70px 5% 100px;
+}
+.project .main {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+.project .box {
+    flex: 1 1 90%;
+    background-color: rgb(5, 34, 53);
+    border-radius: 20px;
+    padding: 30px;
+}
+
+/* Contact */
+.contact {
+    padding: 70px 5% 100px;
+    background-color: rgb(5, 34, 53);
+}
+.contact .bottom {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+.contact .bottom .left, .contact .bottom .right {
+    flex: 1 1 45%;
+    min-width: 300px;
+    background-color: rgb(16, 50, 72);
+    padding: 30px;
+    border-radius: 15px;
+}
+.contact .bottom .right .box,
+.contact .bottom .right textarea {
+    width: 100%;
+    max-width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+    header .right {
+        display: none; /* later can make hamburger menu */
+    }
+    .home {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .home .right img {
+        width: 250px;
+        height: 250px;
+    }
+}
+@media (max-width: 768px) {
+    .about .main,
+    .project .main,
+    .contact .bottom {
+        flex-direction: column;
+    }
+    header .left h1 {
+        font-size: 1.2rem;
+    }
+    .home .left h1 {
+        font-size: 2rem;
+    }
+}
+@media (max-width: 480px) {
+    .home .left h1 {
+        font-size: 1.5rem;
+    }
+    .home .left h2,
+    .home .left h3 {
+        font-size: 1rem;
+    }
+    .skills-container .skill {
+        font-size: 0.8rem;
+        padding: 5px 10px;
+    }
+}
